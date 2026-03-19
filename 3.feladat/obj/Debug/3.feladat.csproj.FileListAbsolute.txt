@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\bin\Debug\3.feladat.exe.config
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\bin\Debug\3.feladat.exe
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\bin\Debug\3.feladat.pdb
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\obj\Debug\3.feladat.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\obj\Debug\3.feladat.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\obj\Debug\3.feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\obj\Debug\3.feladat.exe
+C:\Users\tanulo\Desktop\GyakFajlkezeles_Makula_Elemér_Rikárdó\3.feladat\obj\Debug\3.feladat.pdb
